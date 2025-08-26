@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    header, footer {
+      padding: 10px 20px;
+      color: white;
+      background-color: #4CAF50;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .dark header, .dark footer {
+      background-color: #333;
+    }
+
+    .sidebar {
+      width: 200px;
+      background-color: #f0f0f0;
+      padding: 20px;
+      float: left;
+      height: calc(100vh - 80px);
+    }
+
+    .dark .sidebar {
+      background-color: #555;
+    }
+
+    .sidebar a {
+      display: block;
+      margin: 10px 0;
+      text-decoration: none;
+    }
+
+    main {
+      margin-left: 220px;
+      padding: 20px;
+      background-color: white;
+      min-height: calc(100vh - 80px);
+    }
+
+    .dark main {
+      background-color: #222;
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>Admin Dashboard</h2>
+    <label><input type="checkbox" id="darkMode"> Dark Mode</label>
+  </header>
+
+  <aside class="sidebar">
+    <a href="#">Home</a>
+    <a href="#">Users</a>
+    <a href="#">Settings</a>
+  </aside>
+
+  <main>
+    <h3>Welcome, Admin!</h3>
+    <p>This is the main content area. Add charts, tables, or reports here.</p>
+  </main>
+
+  <footer>
+    &copy; 2025 Admin Panel
+  </footer>
+
+  <script>
+    const checkbox = document.getElementById('darkMode');
+    checkbox.addEventListener('change', function() {
+      document.body.classList.toggle('dark', this.checked);
+    });
+  </script>
+</body>
+</html>
